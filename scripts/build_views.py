@@ -31,13 +31,12 @@ LIST_NOTE = {"catalogue": "coded on the six design axes (Supplementary Data 1)",
              "diffusion sample": "diffusion comparison sample (Supplementary Table S3)",
              "excluded": "recorded as excluded or not drawn into a sample; kept in the database only"}
 CITATION = """```bibtex
-@article{xue2026generative,
-  title   = {Generative transport models in medical imaging: a unified survey},
-  author  = {Xue, Haowen and Chen, Hao and Hu, Hexuan and Li, Chao and Zhang, Tingbo and
-             Sch{\\"o}nlieb, Carola-Bibiane and Xu, Haoli and Han, Yi and Huang, Qian},
-  journal = {Artificial Intelligence Review},
-  year    = {2026},
-  note    = {under review; citation to be updated on publication}
+@misc{xue2026generative,
+  title  = {Generative transport models in medical imaging: a unified survey},
+  author = {Xue, Haowen and Chen, Hao and Li, Chao and Hu, Hexuan and Zhang, Tingbo and
+            Chen, Yiyang and Liu, Chaoyu and Sch{\\"o}nlieb, Carola-Bibiane and Li, Xing and Huang, Qian},
+  year   = {2026},
+  note   = {citation to be updated on publication}
 }
 ```"""
 
@@ -262,7 +261,7 @@ def main():
          "It accompanies our survey and holds every study the survey screened in, not only the ones it discusses. "
          f"Studies the survey discusses are marked ★ ({n_star} of {len(rows_all)}).", "",
          "## Citation", "",
-         "The survey is under review. This entry is a placeholder and will be replaced by the final reference.", "", CITATION, "",
+         "This entry is a placeholder and will be replaced by the final reference.", "", CITATION, "",
          "## How to use", "",
          "- Browse the Markdown views below. Each view is a table of year, title (linked to the DOI, arXiv page or URL), venue, "
          "model family, task, ★ for studies in the paper, and a code link where one is recorded. Rows are sorted by year (newest first), then title.",

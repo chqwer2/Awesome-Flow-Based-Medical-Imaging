@@ -4,16 +4,15 @@ A database of studies on flow-based generative models for medical imaging (flow 
 
 ## Citation
 
-The survey is under review. This entry is a placeholder and will be replaced by the final reference.
+This entry is a placeholder and will be replaced by the final reference.
 
 ```bibtex
-@article{xue2026generative,
-  title   = {Generative transport models in medical imaging: a unified survey},
-  author  = {Xue, Haowen and Chen, Hao and Hu, Hexuan and Li, Chao and Zhang, Tingbo and
-             Sch{\"o}nlieb, Carola-Bibiane and Xu, Haoli and Han, Yi and Huang, Qian},
-  journal = {Artificial Intelligence Review},
-  year    = {2026},
-  note    = {under review; citation to be updated on publication}
+@misc{xue2026generative,
+  title  = {Generative transport models in medical imaging: a unified survey},
+  author = {Xue, Haowen and Chen, Hao and Li, Chao and Hu, Hexuan and Zhang, Tingbo and
+            Chen, Yiyang and Liu, Chaoyu and Sch{\"o}nlieb, Carola-Bibiane and Li, Xing and Huang, Qian},
+  year   = {2026},
+  note   = {citation to be updated on publication}
 }
 ```
 
